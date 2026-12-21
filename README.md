@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/ardeebuilds/"><img src="assets/instagram.svg" width="22" align="absmiddle" alt=""> Instagram <img src="assets/external.svg" width="14" alt=""></a>
 </p>
 
-I lead the Board of Programmers at JPCS-QCU, where my team is building an election system for students across three campuses.
+I lead the Board of Programmers at JPCS-QCU.
 
 My interest in research started with the PhilSA and JAXA Space Seeds program. I wrote Python scripts to catch gaps in our plant growth records. More recently, I represented QCU as a **Top 10 finalist** at the 2026 UPLB NextGen Agri Hackathon.
 
