@@ -3,7 +3,7 @@
 <h2 align="center">Gabriel Ardee R. Laraño</h2>
 <p align="center">
   An entrepreneurial first-year computer science student at Quezon City University.<br><br>
-  <a href="https://miraflowwer.github.io/miraflowwer/Ardee-Larano.pdf"><strong>View my résumé</strong> <img src="assets/external.svg" width="14" alt=""></a> &nbsp; · &nbsp;
+  <a href="https://miraflowwer.github.io/miraflowwer/Ardee-Larano.pdf?rev=8a5f489"><strong>View my résumé</strong> <img src="assets/external.svg" width="14" alt=""></a> &nbsp; · &nbsp;
   <a href="https://www.facebook.com/ardeebuilds/"><img src="assets/facebook.svg" width="22" align="absmiddle" alt="">&nbsp;Facebook&nbsp;<img src="assets/external.svg" width="14" align="absmiddle" alt=""></a> &nbsp; · &nbsp;
   <a href="https://www.instagram.com/ardeebuilds/"><img src="assets/instagram.svg" width="22" align="absmiddle" alt="">&nbsp;Instagram&nbsp;<img src="assets/external.svg" width="14" align="absmiddle" alt=""></a>
 </p>
