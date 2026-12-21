@@ -45,6 +45,9 @@ Expected May 2030</p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/marks/css.png" width="48" height="48" title="CSS" alt="CSS"></a> &nbsp;
   <a href="https://react.dev"><img src="assets/marks/react.png" width="48" height="48" title="React" alt="React"></a> &nbsp;
   <a href="https://nodejs.org"><img src="assets/marks/node.js.png" width="48" height="48" title="Node.js" alt="Node.js"></a> &nbsp;
+  <a href="https://threejs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/marks/threejs-dark.svg"><img src="assets/marks/threejs.svg" width="48" height="48" title="Three.js" alt="Three.js"></picture></a> &nbsp;
+  <a href="https://www.babylonjs.com"><img src="assets/marks/babylonjs.svg" width="48" height="48" title="Babylon.js" alt="Babylon.js"></a> &nbsp;
+  <a href="https://phaser.io"><img src="assets/marks/phaser.png" width="48" height="48" title="Phaser" alt="Phaser"></a> &nbsp;
 </p>
 
 <p>
