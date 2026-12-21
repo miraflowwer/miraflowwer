@@ -1,0 +1,24 @@
+name: Refresh contribution calendar
+on:
+  schedule:
+    - cron: '23 16 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the past year
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f query='{user(login:"miraflowwer"){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionLevel}}}}}}' | python3 calendar.py > assets/year.svg
+          git diff --quiet -- assets/year.svg && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/year.svg
+          git commit -m 'chore: refresh contribution calendar'
+          git push
