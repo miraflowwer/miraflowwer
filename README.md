@@ -84,7 +84,7 @@ Expected May 2030</p>
   <a href="https://openai.com/codex"><img src="assets/tools/codex.png" width="60" title="Codex" alt="Codex"></a> &nbsp;
   <a href="https://claude.com/product/claude-code"><img src="assets/tools/claude-code.png" width="60" title="Claude Code" alt="Claude Code"></a> &nbsp;
   <a href="https://antigravity.google"><img src="assets/tools/antigravity.png" width="60" title="Antigravity" alt="Antigravity"></a> &nbsp;
-  <a href="https://pi.dev"><img src="assets/tools/pi.png" width="60" title="Pi" alt="Pi"></a> &nbsp;
+  <a href="https://pi.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools/pi-dark.svg"><img src="assets/tools/pi-light.svg" width="60" height="60" title="Pi" alt="Pi"></picture></a> &nbsp;
 </p>
 
 ### GitHub activity
