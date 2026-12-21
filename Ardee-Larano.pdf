@@ -24,20 +24,119 @@ endobj
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Resources <<
 /Font 6 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
 /Rotate 0
 /Trans <<
 >>
 /Type /Page
 /Parent 2 0 R
+/Annots [ 15 0 R 16 0 R ]
 >>
 endobj
 5 0 obj
+[ 17 0 R 18 0 R ]
+endobj
+6 0 obj
 <<
-/Length 11926
+/F1 7 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 8 0 R
+/F3 9 0 R
+/F3-0 13 0 R
+/F4 10 0 R
+/F4-0 14 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Times-Italic
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057miraflowwer\057Tanim)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 407 188 546 201 ]
+/Subtype /Link
+/Type /Annot
+/P 4 0 R
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057miraflowwer\057WildSense)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 407 109 546 122 ]
+/Subtype /Link
+/Type /Annot
+/P 4 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 9228
 >>
 stream
+q
 1 0 0 1 0 0 cm
 BT
 /F1 12 Tf
@@ -911,282 +1010,206 @@ n
 S
 Q
 Q
-q
-1 0 0 1 49.2 190.2898 cm
-q
-0 0 0 rg
-BT
-/F1 10 Tf
-12 TL
-ET
-q
-1 0 0 1 0 0 cm
-q
-BT
-1 0 0 1 4 2.1 Tm
-12.4 TL
-/F2 10.3 Tf
-0 0 0 rg
-(RESBAK\041 \050Game Prototype\051) Tj
-/F3 10.3 Tf
-( \174 ) Tj
-/F4 10.3 Tf
-(Godot Engine\054 GDScript\054 C\043\054 Blender\054 Meshy AI) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 397.5005 0 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 2.1 Tm
-/F2 10.3 Tf
-12.4 TL
-40.16042 0 Td
-(October 2026) Tj
-T*
--40.16042 0 Td
-ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 49.2 153.0898 cm
-q
-BT
-1 0 0 1 4 26.9 Tm
-/F1 10 Tf
-12 TL
-0 0 0 rg
-<7f> Tj
-ET
-BT
-1 0 0 1 14 26.9 Tm
--0.106727 Tw
-12.4 TL
-/F3 10.3 Tf
-0 0 0 rg
-(Developed the backend game logic in GDScript\054 ported from an initial C\043 build\054 as ) Tj
-/F2 10.3 Tf
-(Backend Developer in a team of) Tj
-T*
-0 Tw
-0.098945 Tw
-(5) Tj
-/F3 10.3 Tf
-( for a working prototype that combines the Filipino street games Block 1\0552\0553 and Agawan Base\054 built in ) Tj
-/F2 10.3 Tf
-(1 week) Tj
-/F3 10.3 Tf
-( for) Tj
-T*
-0 Tw
-(the DOST Level Up 3\0560 Esports Game Dev Challenge\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 49.2 128.2898 cm
-q
-BT
-1 0 0 1 4 14.5 Tm
-/F1 10 Tf
-12 TL
-0 0 0 rg
-<7f> Tj
-ET
-0 0 0 rg
-BT
-1 0 0 1 14 14.5 Tm
-/F3 10.3 Tf
-12.4 TL
-1.095877 Tw
-(Integrated 3D assets into the Godot build with teammates\054 using a pipeline of Meshy AI for asset generation and) Tj
-T*
-0 Tw
-(Blender for rigging and animation\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 49.2 123.7898 cm
-Q
-q
-1 0 0 1 49.2 111.3898 cm
-q
-0 0 0 rg
-BT
-/F1 10 Tf
-12 TL
-ET
-q
-1 0 0 1 0 0 cm
-q
-BT
-1 0 0 1 4 2.1 Tm
-12.4 TL
-/F2 10.3 Tf
-0 0 0 rg
-(SVEIR Epidemiological Model for Measles in Quezon City) Tj
-/F3 10.3 Tf
-( \174 ) Tj
-/F4 10.3 Tf
-(Python\054 R\054 React\054 HTML\054 CSS) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 397.5005 0 cm
-q
-0 0 0 rg
-BT
-1 0 0 1 0 2.1 Tm
-/F2 10.3 Tf
-12.4 TL
-34.43362 0 Td
-(February 2026) Tj
-T*
--34.43362 0 Td
-ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 49.2 74.18976 cm
-q
-BT
-1 0 0 1 4 26.9 Tm
-/F1 10 Tf
-12 TL
-0 0 0 rg
-<7f> Tj
-ET
-0 0 0 rg
-BT
-1 0 0 1 14 26.9 Tm
-/F3 10.3 Tf
-12.4 TL
-2.717349 Tw
-(Developed a compartmental model with a Python and R backend and a React frontend to simulate measles) Tj
-T*
-0 Tw
-0.710792 Tw
-(transmission in Quezon City\054 coordinating with the Quezon City Epidemiology and Surveillance Unit \050QCESU\051 to) Tj
-T*
-0 Tw
-(source data and align model assumptions with local surveillance records\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 49.2 49.38976 cm
-q
-BT
-1 0 0 1 4 14.5 Tm
-/F1 10 Tf
-12 TL
-0 0 0 rg
-<7f> Tj
-ET
-BT
-1 0 0 1 14 14.5 Tm
-0.603838 Tw
-12.4 TL
-/F3 10.3 Tf
-0 0 0 rg
-(Evaluated ) Tj
-/F2 10.3 Tf
-(2\054000\053) Tj
-/F3 10.3 Tf
-( vaccination and outbreak scenarios through simulation only to project infection trends\073 presented) Tj
-T*
-0 Tw
-(as a capstone in Lagro High School\047s research competition\056) Tj
-T*
-ET
-Q
-Q
-q
-1 0 0 1 49.2 44.88976 cm
+
 Q
 
 endstream
 endobj
-6 0 obj
+18 0 obj
 <<
-/F1 7 0 R
-/F2 8 0 R
-/F3 9 0 R
-/F4 10 0 R
+/Length 1948
 >>
-endobj
-7 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-8 0 obj
-<<
-/BaseFont /Times-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
->>
-endobj
-9 0 obj
-<<
-/BaseFont /Times-Roman
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
->>
-endobj
-10 0 obj
-<<
-/BaseFont /Times-Italic
-/Encoding /WinAnsiEncoding
-/Name /F4
-/Subtype /Type1
-/Type /Font
->>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 49 190 Tm
+(Tanim) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 85.174 190 Tm
+(\174 React\054 Python\054 SQLite) Tj
+T*
+ET
+0.02 0.25 0.43 rg
+BT
+/F4-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 417.4 190 Tm
+(github\056com\057miraflowwer\057Tanim) Tj
+T*
+ET
+0 0 0 rg
+BT
+1 0 0 1 49 178 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 178 Tm
+(As main full\055stack developer\054 built an offline crop planner for Luzon farmers and cooperatives\056 Combined harvest) Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 166 Tm
+(records\054 farmgate prices and costs so growers could compare crops before buying seed\056) Tj
+T*
+ET
+BT
+1 0 0 1 49 154 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 154 Tm
+(Kept missing harvest reports separate from zero yields to avoid false supply gaps\056 Our team placed in the Top 10 at) Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 142 Tm
+(the 2026 UPLB NextGen Agri Hackathon\056) Tj
+T*
+ET
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 49 111 Tm
+(WildSense) Tj
+T*
+ET
+BT
+/F3-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 103.511 111 Tm
+(\174 TypeScript\054 React\054 Leaflet) Tj
+T*
+ET
+0.02 0.25 0.43 rg
+BT
+/F4-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 400.18 111 Tm
+(github\056com\057miraflowwer\057WildSense) Tj
+T*
+ET
+0 0 0 rg
+BT
+1 0 0 1 49 99 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 99 Tm
+(As technical lead\054 built a seven\055rule risk engine and interactive map to help rangers prioritize wildlife sightings) Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 87 Tm
+(near farms\056) Tj
+T*
+ET
+BT
+1 0 0 1 49 75 Tm
+<7f> Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 75 Tm
+(Lowered urgency scores for incomplete reports while keeping sightings visible for investigation\056 Our team won) Tj
+T*
+ET
+BT
+/F4-0 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 59 63 Tm
+(second place at the 2026 AI4Good Incubator\056) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 xref
-0 11
-0000000000 65535 f 
+0 19
+0000000011 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000113 00000 n 
 0000000162 00000 n 
-0000000361 00000 n 
-0000012340 00000 n 
-0000012402 00000 n 
-0000012509 00000 n 
-0000012617 00000 n 
-0000012726 00000 n 
+0000000387 00000 n 
+0000000420 00000 n 
+0000000532 00000 n 
+0000000639 00000 n 
+0000000747 00000 n 
+0000000856 00000 n 
+0000000012 00001 f 
+0000000000 00001 f 
+0000000967 00000 n 
+0000001078 00000 n 
+0000001188 00000 n 
+0000001384 00000 n 
+0000001584 00000 n 
+0000010865 00000 n 
 trailer
 <<
-/Size 11
+/Size 19
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-12837
+12866
 %%EOF
