@@ -1,4 +1,7 @@
-<img src="assets/dawn.gif" width="100%" alt="Ardee. Ideas come to life with the right people.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/pond-still.webp">
+  <img src="assets/pond.webp" width="100%" alt="Ardee. A frog in a wizard hat leaps between lily pads while a misty pond turns from dawn to moonlit night.">
+</picture>
 
 <h2 align="center">Gabriel Ardee R. Laraño</h2>
 <p align="center">
