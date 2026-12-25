@@ -7,7 +7,7 @@
 <p align="center">
   An entrepreneurial first-year computer science student at Quezon City University.<br><br>
   <a href="https://ardeebuilds.pages.dev"><strong>View my portfolio</strong> <img src="assets/external.svg" width="14" alt=""></a> &nbsp; · &nbsp;
-  <a href="https://miraflowwer.github.io/miraflowwer/Ardee-Larano.pdf?rev=f5cbc2a"><strong>View my résumé</strong> <img src="assets/external.svg" width="14" alt=""></a> &nbsp; · &nbsp;
+  <a href="https://miraflowwer.github.io/miraflowwer/Ardee-Larano.pdf?rev=de4e7df"><strong>View my résumé</strong> <img src="assets/external.svg" width="14" alt=""></a> &nbsp; · &nbsp;
   <a href="https://www.facebook.com/ardeebuilds/"><img src="assets/facebook.svg" width="22" align="absmiddle" alt="">&nbsp;Facebook&nbsp;<img src="assets/external.svg" width="14" align="absmiddle" alt=""></a> &nbsp; · &nbsp;
   <a href="https://www.instagram.com/ardeebuilds/"><img src="assets/instagram.svg" width="22" align="absmiddle" alt="">&nbsp;Instagram&nbsp;<img src="assets/external.svg" width="14" align="absmiddle" alt=""></a>
 </p>
